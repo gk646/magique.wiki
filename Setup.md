@@ -1,0 +1,1 @@
+This is how you to setup to work with magique.
