@@ -1,0 +1,1 @@
+magique is organized into modules that each focus on a distinct topic.
