@@ -1,5 +1,7 @@
 # magique Wiki
-* [Intro](https://github.com/myproject/wiki/Home)
+* [Home](Home)
+* [Overview](Overview)
+* [Setup](Setup)
 * [Getting Started](Getting-Started)
 * [Modules](Modules)
   * [Assets](Assets)
