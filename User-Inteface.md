@@ -1,0 +1,1 @@
+The UI module handles organizing and drawing interface on top of the game.
