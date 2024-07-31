@@ -1,6 +1,6 @@
-# Creating a game class
+## Creating a game class
 
-To get started with `magique` after you setup everything you need to create a game.
+To get started with `magique` after you set up everything you need to create a game.
 
 To do that include: `#include <magique/core/Game.h>`
 In a new header file create your own game class and subclass the magique::Game.
@@ -13,7 +13,7 @@ Note that both drawWorld() and drawGame() are relative to the camera, but not dr
 Notes: magique uses a fixes timestep update thread. It runs at a stable 60 (configurable) ticks per second. This makes
 many things easier and removes the timestep variable from all functions.
 
-# Creating the first entity
+## Creating the first entity
 
 `magique` automatically creates a camera in the beginning.
 To control the position of the camera assign it to any entity, and it will follow the entities position.
@@ -39,10 +39,13 @@ Use the provided `magique::Give...` to assign components to the newly created en
 You should probably assign it the actor and the camera components.
 
 Now that we defined the blueprint for this entity we can simply create it by calling `ecs/ECS::CreateEntity()` and
-passing in the type, a position and a map. This adds a new instance of this entity to the registry, built according to the blueprint.
+passing in the type, a position and a map. This adds a new instance of this entity to the registry, built according to
+the blueprint.
 
 **Note:** You have to create the MapID enum and yourself. It should contain the different level identifiers e.g.
 _LEVEL_1, TUTORIAL, MAGMA_CAVE_.
 
+## Drawing the first entity
 
-# Drawing the first entity
+After creating your entity and overriding the drawGame() method of core magique::Game class you can start drawing the entities. 
+
