@@ -9,6 +9,6 @@
   * [Multiplayer](Multiplayer)
   * [Persistence](Persistence)
   * [Steam](Steam)
-  * [User Interface](User_Interface)
+  * [User Interface](User-Interface)
   * [Util](Util)
 
